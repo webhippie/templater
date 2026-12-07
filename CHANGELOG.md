@@ -1,5 +1,30 @@
 # Changelog
 
+## [2.9.0](https://github.com/webhippie/templater/compare/v2.8.0...v2.9.0) (2026-12-07)
+
+* automated release update [skip ci] ([51bb57c](https://github.com/webhippie/templater/commit/51bb57c6eaa9220f6c4431ebc2bb21f25dd13286))
+* automated release update [skip ci] ([43f97b9](https://github.com/webhippie/templater/commit/43f97b92269d7e389645646d4b1f7fe2cdbb36c3))
+
+### Bugfixes
+
+* **deps:** update alpine:3.25 docker digest to 6944791 ([#281](https://github.com/webhippie/templater/issues/281)) ([fbdda23](https://github.com/webhippie/templater/commit/fbdda232049d1c4964d8b289a4209a9b6f6131c7))
+
+### Dependencies
+
+* **minor:** update alpine docker tag to v3.25 ([#279](https://github.com/webhippie/templater/issues/279)) ([b6cbdf8](https://github.com/webhippie/templater/commit/b6cbdf8469856620d7ff3b49f8f72231f36aabce))
+* **mise:** update dependency cosign to v3.1.5 ([#272](https://github.com/webhippie/templater/issues/272)) ([357331b](https://github.com/webhippie/templater/commit/357331b6dbb8052c112b7ae1e4e4b7b3cb4ad4e8))
+* **mise:** update dependency cosign to v3.1.6 ([#273](https://github.com/webhippie/templater/issues/273)) ([7c3e3c5](https://github.com/webhippie/templater/commit/7c3e3c5b2302a4cf9e0a33b8832f68cc0013122a))
+* **mise:** update dependency github:cloudsmith-io/cloudsmith-cli to v1.32.0 ([#275](https://github.com/webhippie/templater/issues/275)) ([e2f7aec](https://github.com/webhippie/templater/commit/e2f7aecfb0c59503d405ee6870064095ec98f534))
+* **mise:** update dependency github:cloudsmith-io/cloudsmith-cli to v1.32.2 ([#282](https://github.com/webhippie/templater/issues/282)) ([fa49e0b](https://github.com/webhippie/templater/commit/fa49e0bf003f7d041d319e06e74dc35144bb25d3))
+* **mise:** update dependency goreleaser to v2.20.4 ([#280](https://github.com/webhippie/templater/issues/280)) ([5d620b2](https://github.com/webhippie/templater/commit/5d620b2c8d996539c84dfcbd6e21affb3497412a))
+* **mise:** update dependency goreleaser to v2.20.5 ([#284](https://github.com/webhippie/templater/issues/284)) ([eb29816](https://github.com/webhippie/templater/commit/eb2981648661ef44ec9105cb1fce8778a8b74d1b))
+* **mise:** update dependency hugo to v0.171.0 ([#276](https://github.com/webhippie/templater/issues/276)) ([e16d2eb](https://github.com/webhippie/templater/commit/e16d2eb2b453102acc6ef619e40f76a767b43ecc))
+* **mise:** update dependency hugo to v0.171.1 ([#283](https://github.com/webhippie/templater/issues/283)) ([70c9d59](https://github.com/webhippie/templater/commit/70c9d59ca5f1d473690fb7028491a9a7e8b3bda2))
+* **mise:** update dependency prek to v0.5.12 ([#274](https://github.com/webhippie/templater/issues/274)) ([3c3bd7d](https://github.com/webhippie/templater/commit/3c3bd7d98a2c299b68552fa580040724d469b864))
+* **mise:** update dependency prek to v0.6.0 ([#277](https://github.com/webhippie/templater/issues/277)) ([79ef40c](https://github.com/webhippie/templater/commit/79ef40cea1fa4051780a70abdd5fbd042b5b8ba4))
+* **mise:** update dependency prek to v0.6.1 ([#285](https://github.com/webhippie/templater/issues/285)) ([4e408b7](https://github.com/webhippie/templater/commit/4e408b7b485be8c3bcd1ca4ddf48cfe687e4873e))
+* **mise:** update dependency task to v3.55.0 ([#278](https://github.com/webhippie/templater/issues/278)) ([152a68e](https://github.com/webhippie/templater/commit/152a68e15a7f56d40057df0d926ce5f45f646347))
+
 ## [2.8.0](https://github.com/webhippie/templater/compare/v2.7.7...v2.8.0) (2026-11-23)
 
 * automated release update [skip ci] ([80755a9](https://github.com/webhippie/templater/commit/80755a9ba253fa1f1c795576dc1a64b09adebc02))
