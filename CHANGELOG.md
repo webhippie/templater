@@ -1,5 +1,27 @@
 # Changelog
 
+## [2.9.1](https://github.com/webhippie/templater/compare/v2.9.0...v2.9.1) (2026-12-15)
+
+* automated release update [skip ci] ([140d515](https://github.com/webhippie/templater/commit/140d515cc3ad96c72c7b0fe176a34e11e737cc32))
+
+### Bugfixes
+
+* **deps:** update golang:1.27.5-alpine docker digest to 116c17d ([#294](https://github.com/webhippie/templater/issues/294)) ([589a811](https://github.com/webhippie/templater/commit/589a811a11e6cc204c733b5bad7d8091634b60ce))
+
+### Dependencies
+
+* **mise:** update dependency github:cloudsmith-io/cloudsmith-cli to v1.32.3 ([#292](https://github.com/webhippie/templater/issues/292)) ([f77f670](https://github.com/webhippie/templater/commit/f77f6706e03c742c99f3bd1abc3a9ac372d9cfc1))
+* **mise:** update dependency github:sass/dart-sass to v1.109.0 ([#289](https://github.com/webhippie/templater/issues/289)) ([8c0276d](https://github.com/webhippie/templater/commit/8c0276d18f214f4aad12118073677160b399392c))
+* **mise:** update dependency go to v1.27.5 ([#287](https://github.com/webhippie/templater/issues/287)) ([ac10f1c](https://github.com/webhippie/templater/commit/ac10f1c52b4d52adffffebe7acdf93a86be7fb35))
+* **mise:** update dependency golangci-lint to v2.16.0 ([#291](https://github.com/webhippie/templater/issues/291)) ([c1c32ae](https://github.com/webhippie/templater/commit/c1c32ae48aba956722b7a4b755981b2ab91003b1))
+* **mise:** update dependency goreleaser to v2.20.6 ([#293](https://github.com/webhippie/templater/issues/293)) ([d2990ee](https://github.com/webhippie/templater/commit/d2990ee7efaa1b40aa79192211ad6a4d12c3d162))
+* **mise:** update dependency hugo to v0.171.2 ([#286](https://github.com/webhippie/templater/issues/286)) ([4a0992b](https://github.com/webhippie/templater/commit/4a0992b9196c5b4c05e51e0d272b53359dda1944))
+* **mise:** update dependency hugo to v0.172.0 ([#290](https://github.com/webhippie/templater/issues/290)) ([7425502](https://github.com/webhippie/templater/commit/7425502f4dafd419be855f1fe0cb75963ac22690))
+* **mise:** update dependency hugo to v0.172.1 ([#295](https://github.com/webhippie/templater/issues/295)) ([9aed667](https://github.com/webhippie/templater/commit/9aed66734cae4912b165fa1dc286de571fb0190b))
+* **mise:** update dependency hugo to v0.172.2 ([#296](https://github.com/webhippie/templater/issues/296)) ([21aa319](https://github.com/webhippie/templater/commit/21aa3198394a5c77b39518b3613ee993223ee53a))
+* **mise:** update dependency hugo to v0.172.3 ([#297](https://github.com/webhippie/templater/issues/297)) ([0b940fd](https://github.com/webhippie/templater/commit/0b940fd8d81f411c2e62f94aa72e54ffdd355f2c))
+* **patch:** update golang docker tag to v1.27.5 ([#288](https://github.com/webhippie/templater/issues/288)) ([887ab7f](https://github.com/webhippie/templater/commit/887ab7fffdabeec014d0cb0008d2324bb5d949a2))
+
 ## [2.9.0](https://github.com/webhippie/templater/compare/v2.8.0...v2.9.0) (2026-12-07)
 
 * automated release update [skip ci] ([51bb57c](https://github.com/webhippie/templater/commit/51bb57c6eaa9220f6c4431ebc2bb21f25dd13286))
