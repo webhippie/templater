@@ -1,5 +1,24 @@
 # Changelog
 
+## [2.9.2](https://github.com/webhippie/templater/compare/v2.9.1...v2.9.2) (2026-12-21)
+
+* automated release update [skip ci] ([757d843](https://github.com/webhippie/templater/commit/757d843a303409304d985c1cfa80a9ff4257f482))
+
+### Bugfixes
+
+* **deps:** update docker digests ([#299](https://github.com/webhippie/templater/issues/299)) ([ceaec30](https://github.com/webhippie/templater/commit/ceaec30b26220ee4031655192b0036e20e79d359))
+* **deps:** update golang:1.27.5-alpine docker digest to 5f45016 ([#300](https://github.com/webhippie/templater/issues/300)) ([376def4](https://github.com/webhippie/templater/commit/376def4635d15626178dff0d045bdba0def22117))
+* **deps:** update golang:1.27.5-alpine docker digest to 8a75a68 ([#303](https://github.com/webhippie/templater/issues/303)) ([0d73b89](https://github.com/webhippie/templater/commit/0d73b89408168710c6ce919dd4c367c4e54bf2e9))
+
+### Dependencies
+
+* **mise:** update dependency cosign to v3.1.7 ([#304](https://github.com/webhippie/templater/issues/304)) ([ace705d](https://github.com/webhippie/templater/commit/ace705d70bb6a0f5849ad8892969ebcd1d16fe8d))
+* **mise:** update dependency github:sass/dart-sass to v2 ([3d3fb13](https://github.com/webhippie/templater/commit/3d3fb13ee5ae3f24c78ed6fcf35865350926e043))
+* **mise:** update dependency github:sass/dart-sass to v2.1.0 ([#302](https://github.com/webhippie/templater/issues/302)) ([928ef1f](https://github.com/webhippie/templater/commit/928ef1fd42e3a5e2c22f6efb6c52b186bfbf9fd9))
+* **mise:** update dependency github:sass/dart-sass to v2.2.0 ([#306](https://github.com/webhippie/templater/issues/306)) ([51608a2](https://github.com/webhippie/templater/commit/51608a2731f16671305a15d794b8d06697d659ea))
+* **mise:** update dependency hugo to v0.172.4 ([#305](https://github.com/webhippie/templater/issues/305)) ([a8de86b](https://github.com/webhippie/templater/commit/a8de86bdc9591e24e26fcc7377219ae738f29d0d))
+* **mise:** update dependency prek to v0.6.2 ([#307](https://github.com/webhippie/templater/issues/307)) ([9b5f469](https://github.com/webhippie/templater/commit/9b5f469e9ed204a8b8699214ad9c227870649938))
+
 ## [2.9.1](https://github.com/webhippie/templater/compare/v2.9.0...v2.9.1) (2026-12-15)
 
 * automated release update [skip ci] ([140d515](https://github.com/webhippie/templater/commit/140d515cc3ad96c72c7b0fe176a34e11e737cc32))
